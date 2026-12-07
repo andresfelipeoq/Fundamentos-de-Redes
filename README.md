@@ -2,6 +2,8 @@
 
 Sitio web educativo e interactivo para el curso **Fundamentos de Redes**. Presenta módulos teóricos, ejemplos y actividades prácticas de simulación sobre conceptos de redes de computadoras.
 
+https://andresfelipeoq.github.io/Fundamentos-de-Redes/
+
 ## Contenido del proyecto
 
 | Archivo | Descripción |
