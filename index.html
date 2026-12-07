@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Fundamentos de Redes: curso interactivo con laboratorios. Ing. Andrés Felipe Osorio Quintero.">
+<title>Fundamentos de Redes</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<header class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <p class="tag">Redes de computadoras</p>
+    <h1>Fundamentos de Redes</h1>
+    <p class="lead">Entiende cómo se conectan los equipos, cómo viajan los datos y cómo funciona la red detrás de cada aplicación web. Teoría clara, ejemplos reales y laboratorios que puedes manipular.</p>
+    <p class="teacher">Docente: <strong>Ingeniero de Software Andrés Felipe Osorio Quintero</strong></p>
+    <div class="cta">
+      <a class="btn" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">Visita mis cursos completos en YouTube</a>
+      <button class="btn ghost" id="toggleAll" type="button">Expandir todos los módulos</button>
+    </div>
+    <ul class="stats" id="stats"></ul>
+  </div>
+</header>
+<main class="wrap">
+  <div class="bar"><input id="search" type="search" placeholder="Buscar un tema (ej: DNS, subred, firewall)" aria-label="Buscar tema"><span id="count"></span></div>
+  <section id="modules" aria-label="Módulos del curso"></section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Fundamentos de Redes - Ing. Andrés Felipe Osorio Quintero</p>
+    <a class="btn" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">Visita mis cursos completos en YouTube</a>
+  </div>
+</footer>
+<button id="topBtn" type="button" aria-label="Subir al inicio">Subir</button>
+<script src="script.js"></script>
+</body>
+</html>
