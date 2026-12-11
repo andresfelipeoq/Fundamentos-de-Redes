@@ -32,26 +32,8 @@ También puedes utilizar una extensión de servidor local, como **Live Server** 
 - Actividades interactivas de práctica y simulación sobre direcciones IP, subredes, puertos, protocolos, DNS, DHCP, modelo OSI, seguridad y otros conceptos de redes.
 - Diseño adaptable a pantallas de escritorio y dispositivos móviles.
 
-> **Nota:** Los laboratorios incluidos son actividades educativas de simulación. Sus resultados no representan pruebas reales de conectividad ni modifican la configuración de red del dispositivo.
 
-## Publicación en GitHub Pages
 
-1. Crea un repositorio en GitHub.
-2. Sube `index.html`, `styles.css` y `script.js` a la raíz del repositorio.
-3. En el repositorio, entra en **Settings → Pages**.
-4. En la sección de compilación y despliegue, selecciona **Deploy from a branch**.
-5. Selecciona la rama principal (`main`) y la carpeta raíz (`/root`).
-6. Guarda los cambios y espera a que GitHub Pages publique el sitio.
-
-Asegúrate de que el archivo de inicio se llame exactamente `index.html` y de que los tres archivos permanezcan en la misma carpeta.
-
-## Personalización
-
-- Para modificar los textos, ejemplos, temas y actividades de los módulos, edita `script.js`.
-- Para cambiar colores, tipografías, espacios y diseño, edita `styles.css`.
-- Para modificar la estructura general, los enlaces o los elementos principales de la página, edita `index.html`.
-
-## Autoría
 
 **Docente:** Ingeniero de Software Andrés Felipe Osorio Quintero
 
